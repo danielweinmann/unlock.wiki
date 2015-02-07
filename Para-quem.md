@@ -26,7 +26,7 @@ No entanto, a [[maneira de funcionar|Como funciona]] do Unlock torna ele mais at
 
 ### Para quem _não_ é o Unlock?
 
-Da mesma forma, a forma [[como funciona]] o Unlock torna ele menos interessante para pessoas que:
+Da mesma forma, [[funcionamento|Como funciona]] do Unlock torna ele menos interessante para pessoas que:
 
 * Queiram financiar projetos pontuais e não processos contínuos. Neste caso, ferramentas como o [Catarse](http://catarse.me) e o [Benfeitoria](http://benfeitoria.com) são mais recomendadas.
 
